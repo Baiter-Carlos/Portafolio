@@ -149,7 +149,7 @@ app.innerHTML = `
         <div class="hero-decoracion" aria-hidden="true">
             <img
                 class="imagen-perfil"
-                src="/images/perfil.jpeg"
+                src="images/perfil.jpeg"
                 alt="Fotografía de ${escapar(perfil.nombre)}"
             />
         </div>
