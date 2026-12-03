@@ -12,8 +12,8 @@ export const perfil = {
 
     correo: "baitercarlos674@gmail.com",
     github: "https://github.com/Baiter-Carlos",
-    linkedin: "www.linkedin.com/in/carlos-alfredo-baiter-navas-064741431",
-    cv: "CV/Hoja de Vida - Carlos Alfredo Baiter Navas.pdf",
+    linkedin: "https://www.linkedin.com/in/carlos-alfredo-baiter-navas-064741431/",
+    cv: "CV/Hoja de Vida - Carlos Alfredo Baiter Navas-v2.pdf",
 };
 
 export const tecnologias = [

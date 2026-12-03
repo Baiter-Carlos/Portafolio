@@ -270,13 +270,11 @@ app.innerHTML = `
     </dialog>
     `;
 function descargarArchivo() {
-  console.log("Entro de la funcion");
   const enlace = document.createElement("a");
 
-  enlace.href = "CV/Hoja de Vida - Carlos Alfredo Baiter Navas.pdf";
-  enlace.download = "Hoja de Vida - Carlos Alfredo Baiter Navas.pdf";
+  enlace.href = "CV/Hoja de Vida - Carlos Alfredo Baiter Navas-v2.pdf";
+  enlace.download = "Hoja de Vida - Carlos Alfredo Baiter Navas-v2.pdf";
   enlace.click();
-  console.log("Se esta descargando: ", enlace);
 }
 
 const botonCV = app.querySelector("#boton-descargar-cv");
